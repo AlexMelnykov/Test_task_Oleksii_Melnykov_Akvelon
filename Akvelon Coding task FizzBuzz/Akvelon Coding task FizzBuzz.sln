@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Akvelon_Coding_Task_FizzBuzz", "Akvelon_Coding_Task_FizzBuzz\Akvelon_Coding_Task_FizzBuzz.csproj", "{015A0556-5F4B-4669-9B47-88388C3578CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Akvelon_Coding_Task_FizzBuzz.UnitTests", "Akvelon_Coding_Task_FizzBuzz.UnitTests\Akvelon_Coding_Task_FizzBuzz.UnitTests.csproj", "{D1C319C4-ADD6-45CD-89AF-B7A6C0432FD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{015A0556-5F4B-4669-9B47-88388C3578CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{015A0556-5F4B-4669-9B47-88388C3578CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{015A0556-5F4B-4669-9B47-88388C3578CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{015A0556-5F4B-4669-9B47-88388C3578CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1C319C4-ADD6-45CD-89AF-B7A6C0432FD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1C319C4-ADD6-45CD-89AF-B7A6C0432FD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1C319C4-ADD6-45CD-89AF-B7A6C0432FD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1C319C4-ADD6-45CD-89AF-B7A6C0432FD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
